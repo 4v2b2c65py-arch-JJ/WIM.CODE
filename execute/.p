@@ -16,3 +16,9 @@ clock=trace
 player.mode = 3d 
 corneas=tesa.parcel 
 export: .sh 
+import:parcel.exe
+extract:parcel.exe
+telemtry : parcel.exe:dump cache  as folder inclusion for parcel.exe file 
+type:folder+file
+
+name tag set cache.parcel
