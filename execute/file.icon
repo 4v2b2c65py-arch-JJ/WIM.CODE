@@ -1,0 +1,4 @@
+v1=icon.jpg > show:image
+v2=icon.jpg > file: icon.jpg
+v3=icon.jpg > path: execute/icon.jpg
+v4=icon.jpg > source: draag/dra.jpg

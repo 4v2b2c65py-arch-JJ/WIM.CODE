@@ -1,0 +1,5 @@
+// icon pack
+v1=icon.jpg > icon: icon.jpg
+v2=icon.jpg > source: draag/dra.jpg
+v3=icon.jpg > pack: code unification
+v4=icon.jpg > lexicon: installed
